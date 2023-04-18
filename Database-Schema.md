@@ -1,13 +1,13 @@
-There are currently three different tables in the CamerBot database:
+There are currently three different tables in the ProsolisBot database:
 
-* songinfo
+* song_info
   * Stores basic information about each song's artist, artist social media/store links
-* songlikes
+* song_likes
   * Stores records of each like received on a per-song and per-user basis
-* songplays
+* song_plays
   * Stores per-song play history
 
-## songinfo table schema:
+## song_info table schema:
 
 | field name        | field type                              |
 |-------------------|-----------------------------------------|
@@ -22,7 +22,7 @@ There are currently three different tables in the CamerBot database:
 |                   |                                         |
 
 
-## songlikes table schema:
+## song_likes table schema:
 
 | field name  | field type                              |
 |-------------|-----------------------------------------|
@@ -31,7 +31,7 @@ There are currently three different tables in the CamerBot database:
 | user_id     | VARCHAR(255) NOT NULL                   |
 | timestamp   | DATETIME                                |
 
-## songplays table schema:
+## song_plays table schema:
 
 | field name  | field type                              |
 |-------------|-----------------------------------------|
