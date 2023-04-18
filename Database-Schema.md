@@ -20,3 +20,13 @@ There are currently three different tables in the CamerBot database:
 | artist_spotify    | VARCHAR(255)                            |
 | artist_applemusic | VARCHAR(255)                            |
 |                   |                                         |
+
+
+## songlikes table schema:
+
+| field name  | field type                              |
+|-------------|-----------------------------------------|
+| id          | UNSIGNED INT PRIMARY KEY AUTO_INCREMENT |
+| fingerprint | LONGBLOB NOT NULL                       |
+| user_id     | VARCHAR(255) NOT NULL                   |
+| timestamp   | DATETIME                                |
