@@ -19,7 +19,7 @@ There are currently three different tables in the ProsolisBot database:
 | artist_bandcamp   | VARCHAR(255)                            |
 | artist_spotify    | VARCHAR(255)                            |
 | artist_applemusic | VARCHAR(255)                            |
-|                   |                                         |
+| songlikes         | UNSIGNED INT                            |
 
 
 ## song_likes table schema:
