@@ -1,4 +1,4 @@
-There are currently three different tables in the ProsolisBot database:
+There are currently three different tables in the CamerBot database:
 
 * song_info
   * Stores basic information about each song's artist, artist social media/store links
