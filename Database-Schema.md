@@ -9,37 +9,46 @@ There are currently four different tables in the CamerBot database:
 * play_history
   * Stores per-song play history
 
-## song_info table schema:
+## artist_info table schema:
 
 | field name        | field type                              |
 |-------------------|-----------------------------------------|
-| id                | UNSIGNED INT PRIMARY KEY AUTO_INCREMENT |
-| fingerprint       | LONGBLOB NOT NULL                       |
-| artist            | VARCHAR(255) NOT NULL                   |
-| title             | VARCHAR(255) NOT NULL                   |
+| id                | SERIAL PRIMARY KEY                      | 
+| artist_name       | VARCHAR(255) NOT NULL                   |
 | artist_youtube    | VARCHAR(255)                            |
 | artist_bandcamp   | VARCHAR(255)                            |
 | artist_spotify    | VARCHAR(255)                            |
 | artist_applemusic | VARCHAR(255)                            |
-| songlikes         | UNSIGNED INT                            |
+
+
+## song_info table schema:
+
+| field name        | field type                              |
+|-------------------|-----------------------------------------|
+| id                | SERIAL PRIMARY KEY                      |
+| fingerprint       | VARCHAR(8192) NOT NULL                  |
+| artist_id         | INT                                     |
+| title             | VARCHAR(255) NOT NULL                   |
+| songlikes         | INT                                     |
 
 
 ## song_likes table schema:
 
 | field name  | field type                              |
 |-------------|-----------------------------------------|
-| id          | UNSIGNED INT PRIMARY KEY AUTO_INCREMENT |
-| fingerprint | LONGBLOB NOT NULL                       |
+| id          | SERIAL PRIMARY KEY                      |
+| song_id     | INT NOT NULL                            |
 | user_id     | VARCHAR(255) NOT NULL                   |
-| timestamp   | DATETIME                                |
+| platform_name | ENUM                                  |
+| timestamp   | TIMESTAMP                               |
 
-## song_plays table schema:
+## play_history table schema:
 
 | field name  | field type                              |
 |-------------|-----------------------------------------|
 | id          | UNSIGNED INT PRIMARY KEY AUTO_INCREMENT |
-| fingerprint | LONGBLOB NOT NULL                       |
-| timestamp   | DATETIME                                |
+| song_id | INT NOT NULL                                |
+| timestamp   | TIMESTAMP                               |
 
 Postgresql creation script:
 ````
