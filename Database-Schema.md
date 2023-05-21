@@ -46,7 +46,7 @@ There are currently four different tables in the CamerBot database:
 
 | field name  | field type                              |
 |-------------|-----------------------------------------|
-| id          | UNSIGNED INT PRIMARY KEY AUTO_INCREMENT |
+| id          | SERIAL PRIMARY KEY                      |
 | song_id | INT NOT NULL                                |
 | timestamp   | TIMESTAMP                               |
 
